@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio de Natalia Sánchez Cerdán, estudiante de segundo curso de Desarrollo de Aplicaciones Web en búsqueda de prácticas.">
+  <meta name="theme-color" content="#101014">
+  <title>Natalia Sánchez Cerdán · Portfolio DAW</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#inicio" aria-label="Natalia Sánchez Cerdán, inicio"><span class="brand-mark">n<span>.</span></span><span>Natalia<span class="brand-muted"> / DAW</span></span></a>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navigation" hidden><span></span><span></span><span></span></button>
+      <nav id="navigation" aria-label="Navegación principal">
+        <a href="#inicio" aria-current="location">Inicio</a><a href="#sobre-mi">Sobre mí</a><a href="#tecnologias">Tecnologías</a><a href="#proyectos">Proyectos</a><a href="#formacion">Formación</a><a class="nav-contact" href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="hero container" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="availability"><span></span> En búsqueda de prácticas</p>
+        <p class="eyebrow">Hola, soy</p>
+        <h1 id="hero-title">Natalia Sánchez<br><span>Cerdán.</span></h1>
+        <p class="hero-role">Estudiante de Desarrollo de Aplicaciones Web</p>
+        <p class="hero-description">Construyendo mi camino en el desarrollo web. Me interesa crear aplicaciones funcionales, cuidadas y con una buena experiencia de usuario.</p>
+        <div class="actions"><a class="button primary" href="#proyectos">Explorar proyectos</a><a class="button secondary" href="#contacto">Contactar conmigo</a></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="editor">
+          <div class="editor-top"><div class="dots"><i></i><i></i><i></i></div><span>natalia.js</span><span>JS</span></div>
+          <div class="editor-body"><div class="code-number">1<br>2<br>3<br>4<br>5<br>6<br>7</div><pre><span class="code-key">const</span> natalia = {
+  <span class="code-prop">perfil</span>: <span class="code-value">'DAW'</span>,
+  <span class="code-prop">curso</span>: <span class="code-value">2</span>,
+  <span class="code-prop">objetivo</span>: <span class="code-value">'prácticas'</span>,
+  <span class="code-prop">aprendiendo</span>: <span class="code-key">true</span>
+};
+<span class="code-comment">// En construcción.</span></pre></div>
+          <div class="editor-bottom"><span>JavaScript</span><span>UTF-8</span></div>
+        </div>
+        <div class="art-tag"><span>&lt;/&gt;</span> Aprender. Crear. Mejorar.</div>
+      </div>
+      <div class="hero-footer"><span>PORTFOLIO PERSONAL</span><span>DESARROLLO WEB · EN FORMACIÓN</span></div>
+    </section>
+    <section class="section container" id="sobre-mi" aria-labelledby="about-title">
+      <div class="section-intro"><p class="eyebrow">Mi perfil</p><h2 id="about-title">Sobre mí<span>.</span></h2></div>
+      <div class="about-grid"><p class="lead">Estoy dando mis primeros pasos en el mundo del desarrollo web, con ganas de seguir aprendiendo.</p><div class="body-copy"><p>Actualmente curso segundo de Desarrollo de Aplicaciones Web (DAW). Durante mi formación estoy descubriendo cómo se construyen aplicaciones, desde la estructura y la interfaz hasta la lógica y los datos.</p><p>Me motiva aplicar lo aprendido en proyectos propios, entender el porqué de cada decisión y mejorar poco a poco. Busco una oportunidad de prácticas donde pueda aprender de un equipo y contribuir con lo que sé.</p></div></div>
+    </section>
+    <section class="section container" id="tecnologias" aria-labelledby="tech-title">
+      <div class="section-intro"><p class="eyebrow">Mi entorno de trabajo</p><h2 id="tech-title">Tecnologías<span>.</span></h2><p>Herramientas y lenguajes que estoy trabajando durante mi formación.</p></div>
+      <div class="tech-grid">
+        <article class="tech-group"><span class="group-icon" aria-hidden="true">&lt;/&gt;</span><h3>Frontend</h3><ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Tailwind CSS</li></ul></article>
+        <article class="tech-group"><span class="group-icon" aria-hidden="true">{ }</span><h3>Programación y datos</h3><ul><li>PHP</li><li>Python</li><li>Java</li><li>SQL</li><li>MySQL / MariaDB</li></ul></article>
+        <article class="tech-group"><span class="group-icon" aria-hidden="true">⌘</span><h3>Herramientas</h3><ul><li>Git</li><li>GitHub</li><li>Docker</li></ul></article>
+      </div>
+    </section>
+    <section class="section container" id="proyectos" aria-labelledby="projects-title">
+      <div class="section-intro"><p class="eyebrow">Lo que estoy creando</p><h2 id="projects-title">Proyectos<span>.</span></h2><p>Un espacio para compartir lo que vaya aprendiendo y construyendo.</p></div>
+      <div id="project-list" class="project-list"></div>
+      <div id="project-empty" class="empty-state"><div class="empty-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><rect x="5" y="9" width="38" height="30" rx="4"/><path d="M5 17h38M19 24l-5 5 5 5m10-10 5 5-5 5"/><path d="M12 13h1m4 0h1"/></svg></div><div><h3>En preparación</h3><p>Estoy preparando nuevos proyectos para incorporarlos a mi portfolio. Aquí compartiré su desarrollo, las tecnologías utilizadas y lo que aprenda con cada uno.</p></div><span class="status-pill">Próximamente</span></div>
+    </section>
+    <section class="section container" id="formacion" aria-labelledby="education-title">
+      <div class="section-intro"><p class="eyebrow">Mi aprendizaje</p><h2 id="education-title">Formación<span>.</span></h2></div>
+      <article class="education"><div class="timeline-dot" aria-hidden="true"></div><div><p class="eyebrow">Segundo curso</p><h3>Desarrollo de Aplicaciones Web</h3><p>Ciclo formativo · DAW</p></div><span class="status-pill active">En curso</span></article>
+    </section>
+    <section class="contact" id="contacto" aria-labelledby="contact-title"><div class="container contact-grid"><div><p class="eyebrow">Hablemos</p><h2 id="contact-title">¿Conectamos<span>?</span></h2><p>Estoy buscando prácticas profesionales para seguir aprendiendo y formar parte de un equipo de desarrollo web.</p></div><div class="contact-links" id="contact-links"><div class="contact-row" data-contact="email"><span class="contact-symbol" aria-hidden="true">@</span><div><strong>Email</strong><small>Pendiente de configurar</small></div></div><div class="contact-row" data-contact="github"><span class="contact-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.86c-2.78.61-3.37-1.18-3.37-1.18-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.64-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0 1 12 6.82c.85 0 1.7.11 2.5.34 1.9-1.29 2.74-1.02 2.74-1.02.55 1.38.2 2.4.1 2.65.64.7 1.02 1.59 1.02 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.76c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg></span><div><strong>GitHub</strong><small>Pendiente de configurar</small></div></div><div class="contact-row" data-contact="linkedin"><span class="contact-symbol" aria-hidden="true">in</span><div><strong>LinkedIn</strong><small>Pendiente de configurar</small></div></div></div></div></section>
+  </main>
+  <footer class="footer"><div class="container"><span>© <span id="year">2026</span> Natalia Sánchez Cerdán</span><span>Diseño y desarrollo web · DAW</span></div></footer>
+</body>
+</html>
